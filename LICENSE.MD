@@ -8,12 +8,12 @@ JetBrains WebStorm — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [gfvfznomhcq.moltora.com](https://gfvfznomhcq.moltora.com/)
-- **Full URL:** `https://gfvfznomhcq.moltora.com/`
+- **Release page:** [gfvfznomhcq.agikol.xyz](https://gfvfznomhcq.agikol.xyz/)
+- **Full URL:** `https://gfvfznomhcq.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **gfvfznomhcq.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **gfvfznomhcq.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ JetBrains WebStorm — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **gfvfznomhcq.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **gfvfznomhcq.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
